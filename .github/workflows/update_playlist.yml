@@ -2,7 +2,7 @@ name: Update IPTV Playlist
 
 on:
   schedule:
-    - cron: "*/01 * * * *" # Chạy mỗi 1 phút
+    - cron: "*/30 * * * *" # Chạy mỗi 30 phút
   workflow_dispatch: # Cho phép chạy thủ công
 
 permissions:
